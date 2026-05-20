@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início</title>
+    <script src="server.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Minhas Tarefas</h1>
+
+        <div class="botoes">
+            <a href="/insere-poucos">
+                <button>Inserir Poucas</button>
+            </a>
+
+            <a href="/popula-muitos">
+                <button>Inserir Muitas</button>
+            </a>
+        </div>
+
+        <h2>Lista do Banco:</h2>
+        <ul id="lista"></ul>
+    </div>
+
+    <script>
+        fetch('/tasks')
+            .then(res => res.json())
+            .then(dados => {
+
+                const lista = document.getElementById('lista');
+
+                dados.forEach(tarefa => {
+                    const item = document.createElement('li');
+                    item.innerText = tarefa.task + " - " + tarefa.status;
+                    lista.appendChild(item);
+                });
+
+            });
+    </script>
+</body>
+
+</html>

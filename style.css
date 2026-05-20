@@ -1,0 +1,100 @@
+/* Reset básico (evita bugs de espaçamento) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo rosa centralizado */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f7b6d2, #fcd6e6);
+    
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+     padding: 40px 0;
+}
+
+/* Container principal */
+.container {
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+/* Título */
+.container h1 {
+    margin-bottom: 20px;
+    color: #444;
+}
+
+/* Subtítulos */
+.container h2 {
+    margin-top: 20px;
+    color: #666;
+}
+
+/* Área dos botões */
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.botoes a {
+    text-decoration: none;
+}
+
+/* Botões */
+.botoes button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background-color: #ff69b4;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover mais suave */
+.botoes button:hover {
+    background-color: #ff1493;
+    transform: scale(1.03);
+}
+
+/* Lista */
+ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+/* Itens da lista */
+li {
+    background-color: #ffe4ec;
+    padding: 8px;
+    border-radius: 8px;
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* Botão voltar (caso use fora de .botoes) */
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff69b4;
+    color: white;
+    cursor: pointer;
+}
